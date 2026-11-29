@@ -1,0 +1,6 @@
+{
+  "name": "KRONOS SHOP — Hệ Thống Shop Game Tự Động Cao Cấp",
+  "description": "Hệ thống mua bán tài khoản game tự động, cày thuê chuyên nghiệp, nạp game & kho key bản quyền giao ngay 0 giây chuẩn Enterprise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
